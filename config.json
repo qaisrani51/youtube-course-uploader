@@ -1,0 +1,26 @@
+{
+  "source_folder": "D:\\R&D\\Videos\\.NET\\zero-hero-asynchronous-programming",
+  "source_is_course": true,
+
+  "database_path": "data/uploader.db",
+  "credentials_file": "credentials/client_secret.json",
+  "token_file": "credentials/token.json",
+
+  "timezone": "Asia/Karachi",
+  "daily_upload_limit": 110,
+
+  "privacy_status": "private",
+  "playlist_privacy": "private",
+
+  "upload": {
+    "category_id": "27",
+    "chunk_size_mb": 8,
+    "retry_attempts": 5
+  },
+
+  "conversion": {
+    "ffmpeg_path": "ffmpeg",
+    "convert_mkv": true,
+    "convert_avi": true
+  }
+}

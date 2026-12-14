@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+
+credentials/client_secret.json
+credentials/token.json
+
+database/
+temp/
+
+*.log
